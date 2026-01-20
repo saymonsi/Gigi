@@ -1,0 +1,5 @@
+{
+  "name": "Highway Surfer 3D",
+  "description": "Бесконечный раннер в стиле Subway Surfers с 3D-графикой, машинами вместо поездов и комментариями от AI.",
+  "requestFramePermissions": []
+}
